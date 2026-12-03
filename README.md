@@ -35,4 +35,4 @@ The board is divided into three sections: To Do, In Progress, and Done. This all
 
 ## About Me
 
-Created by Jasmine Igwe as part of my 
+Created by Jasmine Igwe  
