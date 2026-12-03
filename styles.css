@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF7FA;
+    color: #352631;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #D65C91;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #352631;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #E8C5D4;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input {
+    min-width: 200px;
+}
+
+form select {
+    min-width: 120px;
+}
+
+input:focus,
+select:focus {
+    border-color: #D65C91;
+}
+
+button {
+    background-color: #D65C91;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #B94478;
+}
+
+.column {
+    background-color: #FCE4EF;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 400px;
+}
+
+.column h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #352631;
+}
+
+.task-card {
+    background-color: #FFFFFF;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #F2D6E2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #352631;
+}
+
+.task-card p {
+    font-size: 13px;
+    color: #777777;
+    margin-top: 10px;
+}
+
+.priority-high {
+    background-color: #FCE1E1;
+    color: #B42318;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority-medium {
+    background-color: #FFF0D5;
+    color: #995C00;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority-low {
+    background-color: #DDF3E4;
+    color: #247A45;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .board {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
