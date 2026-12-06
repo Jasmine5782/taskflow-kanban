@@ -2,30 +2,34 @@
 
 ## About the Project
 
-TaskFlow is a simple task management board I built using HTML and CSS. The idea behind it is to make it easier to organise tasks and keep track of their progress.
+TaskFlow is a task management board I built using HTML, CSS, and JavaScript. It helps users organise tasks and keep track of their progress.
 
-The board is divided into three sections: To Do, In Progress, and Done. This allows users to see which tasks they still need to work on, which ones are ongoing, and which they have completed.
+The board is divided into three sections: To Do, In Progress, and Done. Users can add new tasks, set their priority, move tasks between sections, and delete tasks when they are no longer needed.
 
-## What It Includes
+## Features
 
-- Three sections for organising tasks
-- Six sample task cards
-- Priority labels for High, Medium, and Low tasks
-- Task titles and due dates
-- A form for entering new tasks
-- A layout that adjusts to smaller screens
+- Three sections for organising tasks: To Do, In Progress, and Done
+- Six sample tasks displayed when the board loads
+- Priority levels: High, Medium, and Low
+- A form for adding new tasks
+- Buttons for moving tasks between sections
+- A delete button with a confirmation prompt
+- Automatic task counts for each section
+- Buttons are disabled when a task cannot move further
+- Responsive layout for smaller screens
 
 ## Technologies I Used
 
 - HTML5 for the page structure
 - CSS3 for styling
+- JavaScript for task management and interactivity
 - CSS Grid and Flexbox for the layout
 
 ## Project Files
 
-- index.html contains the structure of the board.
-- styles.css controls the colours, layout, and overall appearance.
-- script.js is included for future JavaScript functionality.
+- `index.html` contains the structure of the board and task form.
+- `styles.css` controls the colours, layout, and appearance.
+- `script.js` stores tasks, displays them, handles form submissions, and manages task actions.
 
 ## How to View the Project
 
@@ -35,4 +39,4 @@ The board is divided into three sections: To Do, In Progress, and Done. This all
 
 ## About Me
 
-Created by Jasmine Igwe  
+Created by Jasmine Igwe.

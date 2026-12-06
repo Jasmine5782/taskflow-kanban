@@ -149,6 +149,49 @@ button:hover {
     font-weight: bold;
 }
 
+
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    gap: 8px;
+}
+
+.task-actions button {
+    border: none;
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.move-btn {
+    background-color: #FCE4EF;
+    color: #731328;
+}
+
+.move-btn:hover:not(:disabled) {
+    background-color: #F5C5DA;
+}
+
+.delete-btn {
+    background-color: #FCE4EF;
+    color: #B42345;
+}
+
+.delete-btn:hover {
+    background-color: #F5C5DA;
+}
+
+.task-actions button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+
 @media (max-width: 700px) {
     .board {
         grid-template-columns: 1fr;

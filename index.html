@@ -1,28 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link href="styles.css" rel="stylesheet">
-        <title>TaskFlow | Kanban Board</title>
-    </head>
-    <body>
-        <header>
-            <h1>TaskFlow</h1>
-            <p>Organise your tasks and track your progress</p>
-        </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="styles.css" rel="stylesheet">
+    <title>TaskFlow | Kanban Board</title>
+</head>
+<body>
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organise your tasks and track your progress</p>
+    </header>
 
-        <form>
-            <label for="task-title">Task Title: </label>
-            <input type="text" 
-            name="task-title" 
-            id="task-title" 
-            placeholder="Enter your task" 
-            required>
-            
+    <form id="task-form">
+        <label for="task-title">Task Title:</label>
+        <input
+            type="text"
+            name="task-title"
+            id="task-title"
+            placeholder="Enter your task"
+            required
+        >
 
         <label for="priority">Priority</label>
-
         <select id="priority" name="priority">
             <option value="low">Low</option>
             <option value="medium">Medium</option>
@@ -30,61 +31,29 @@
         </select>
 
         <button type="submit">Add Task</button>
-        </form>
+    </form>
 
-        <main>
-            <div class="board">
-                <section class="column">
-                    <h2>To Do (2)</h2>
+    <main>
+        <div class="board" id="board">
 
-                    <article class="task-card">
-                        <h3>Build Login Page</h3>
-                        <span class="priority-high">High</span>
-                         <p>Due: 8th December, 2026</p>
-                    </article>
+            <section class="column" data-status="todo">
+                <h2>To Do (<span id="todo-count">0</span>)</h2>
+                <div class="task-list" id="todo-list"></div>
+            </section>
 
-                    <article class="task-card">
-                        <h3>Create WireFrames</h3>
-                        <span class="priority-low">Low</span>
-                        <p>Due: 15th December, 2026</p>
-                    </article>
-                   
-                </section>
+            <section class="column" data-status="doing">
+                <h2>In Progress (<span id="doing-count">0</span>)</h2>
+                <div class="task-list" id="doing-list"></div>
+            </section>
 
-                <section class="column">
-                    <h2>In Progress (2)</h2>
+            <section class="column" data-status="done">
+                <h2>Done (<span id="done-count">0</span>)</h2>
+                <div class="task-list" id="done-list"></div>
+            </section>
 
-                    <article class="task-card">
-                        <h3>Design DashBoard</h3>
-                        <span class="priority-medium">Medium</span>
-                        <p>Due: 5th December, 2026</p>
-                    </article>
+        </div>
+    </main>
 
-                    <article class="task-card">
-                        <h3>Database Setup</h3>
-                        <span class="priority-high">High</span>
-                        <p>Due: 8th December, 2026</p>
-                    </article>
-                </section>
-
-                <section class="column">
-                    <h2>Done (2)</h2>
-
-                    <article class="task-card">
-                        <h3>Project Research</h3>
-                        <span class="priority-low">Low</span>
-                        <p>Due: 1st December, 2026</p>
-                    </article>
-
-                    <article class="task-card">
-                        <h3>Plan Features</h3>
-                        <span class="priority-medium">Medium</span>
-                        <p>Due: 2nd December, 2026</p>
-                    </article>
-                </section>
-            </div>
-            
-        </main>
     <script src="script.js" defer></script>
-    </body>
+</body>
 </html>
