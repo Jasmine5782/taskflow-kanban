@@ -1,42 +1,58 @@
-# TaskFlow - My Kanban Board Project
+# TaskFlow - Kanban Board
 
-## About the Project
-
-TaskFlow is a task management board I built using HTML, CSS, and JavaScript. It helps users organise tasks and keep track of their progress.
-
-The board is divided into three sections: To Do, In Progress, and Done. Users can add new tasks, set their priority, move tasks between sections, and delete tasks when they are no longer needed.
+TaskFlow is a simple task management application built with HTML, CSS, and JavaScript. It allows users to create, manage, edit, and track tasks across three stages of completion.
 
 ## Features
 
-- Three sections for organising tasks: To Do, In Progress, and Done
-- Six sample tasks displayed when the board loads
-- Priority levels: High, Medium, and Low
-- A form for adding new tasks
-- Buttons for moving tasks between sections
-- A delete button with a confirmation prompt
-- Automatic task counts for each section
-- Buttons are disabled when a task cannot move further
-- Responsive layout for smaller screens
+- Add new tasks with priority levels.
+- Move tasks between To Do, In Progress, and Done.
+- Edit existing task titles.
+- Delete tasks.
+- Save tasks automatically using localStorage.
+- Restore saved tasks after refreshing the page.
+- Import five sample tasks from an external API.
+- Display loading and error messages during API imports.
+- Search tasks by title in real time.
+- Display task counts for each column.
 
-## Technologies I Used
+## Technologies Used
 
-- HTML5 for the page structure
-- CSS3 for styling
-- JavaScript for task management and interactivity
-- CSS Grid and Flexbox for the layout
+- HTML5
+- CSS3
+- JavaScript
+- Browser localStorage
+- Fetch API
+- JSONPlaceholder API
 
-## Project Files
+## Project Structure
 
-- `index.html` contains the structure of the board and task form.
-- `styles.css` controls the colours, layout, and appearance.
-- `script.js` stores tasks, displays them, handles form submissions, and manages task actions.
+- `index.html` - Application structure.
+- `styles.css` - Application styling.
+- `script.js` - Application functionality and task management.
+- `README.md` - Project documentation.
 
-## How to View the Project
+## How to Run
 
-1. Download or clone the project repository.
+1. Download or clone this repository.
 2. Open the project folder.
-3. Open `index.html` in your browser.
+3. Open `index.html` in your web browser.
+4. Start adding and managing tasks.
 
-## About Me
+An internet connection is required to import sample tasks from JSONPlaceholder.
 
-Created by Jasmine Igwe.
+## Data Storage
+
+TaskFlow uses browser localStorage to save task information. Tasks remain available after refreshing the page, as long as the browser's site storage is not cleared.
+
+## API
+
+Sample tasks are imported from:
+
+https://jsonplaceholder.typicode.com/todos?_limit=5
+
+The imported tasks are assigned English titles and placed in the appropriate columns based on their completion status.
+
+## Author
+
+Jasmine Igwe
+
