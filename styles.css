@@ -1,10 +1,11 @@
-
+/* General Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Page */
 body {
     font-family: Arial, sans-serif;
     background-color: #FFF7FA;
@@ -13,6 +14,7 @@ body {
     padding: 30px;
 }
 
+/* Header */
 header {
     text-align: center;
     margin-bottom: 30px;
@@ -29,12 +31,14 @@ header p {
     color: #352631;
 }
 
+/* Board Layout */
 .board {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
+/* Add Task Form */
 form {
     display: flex;
     justify-content: center;
@@ -52,6 +56,7 @@ form label {
     font-size: 14px;
 }
 
+/* Inputs and Selects */
 input,
 select {
     padding: 12px;
@@ -74,6 +79,7 @@ select:focus {
     border-color: #D65C91;
 }
 
+/* General Buttons */
 button {
     background-color: #D65C91;
     color: white;
@@ -88,6 +94,7 @@ button:hover {
     background-color: #B94478;
 }
 
+/* Board Columns */
 .column {
     background-color: #FCE4EF;
     padding: 20px;
@@ -101,6 +108,7 @@ button:hover {
     color: #352631;
 }
 
+/* Task Cards */
 .task-card {
     background-color: #FFFFFF;
     padding: 18px;
@@ -116,12 +124,7 @@ button:hover {
     color: #352631;
 }
 
-.task-card p {
-    font-size: 13px;
-    color: #777777;
-    margin-top: 10px;
-}
-
+/* Priority Labels */
 .priority-high {
     background-color: #FCE1E1;
     color: #B42318;
@@ -149,12 +152,12 @@ button:hover {
     font-weight: bold;
 }
 
-
-
+/* Task Action Buttons */
 .task-actions {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
     margin-top: 15px;
     gap: 8px;
 }
@@ -163,11 +166,12 @@ button:hover {
     border: none;
     border-radius: 6px;
     padding: 7px 12px;
-    font-size: 16px;
+    font-size: 14px;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
 
+/* Move Buttons */
 .move-btn {
     background-color: #FCE4EF;
     color: #731328;
@@ -177,6 +181,17 @@ button:hover {
     background-color: #F5C5DA;
 }
 
+/* Edit Button */
+.edit-btn {
+    background-color: #FCE4EF;
+    color: #731328;
+}
+
+.edit-btn:hover {
+    background-color: #F5C5DA;
+}
+
+/* Delete Button */
 .delete-btn {
     background-color: #FCE4EF;
     color: #B42345;
@@ -186,14 +201,13 @@ button:hover {
     background-color: #F5C5DA;
 }
 
+/* Disabled Buttons */
 .task-actions button:disabled {
     opacity: 0.35;
     cursor: not-allowed;
 }
 
-
-/* Week 3: Search and import controls */
-
+/* Search, Filter and Import Controls */
 .board-controls {
     display: flex;
     align-items: center;
@@ -204,15 +218,26 @@ button:hover {
     padding: 0 15px;
 }
 
-.board-controls input {
+.board-controls input,
+.board-controls select {
     padding: 11px 14px;
-    border: 1px solid #D4A64A;
+    border: 1px solid #E8C5D4;
     border-radius: 6px;
     font-size: 15px;
+    background-color: #FFFFFF;
+    color: #352631;
+}
+
+.board-controls input {
     width: 260px;
     max-width: 100%;
 }
 
+.board-controls select {
+    cursor: pointer;
+}
+
+/* Control Buttons */
 .board-controls button {
     padding: 11px 16px;
     border: none;
@@ -232,8 +257,18 @@ button:hover {
     cursor: not-allowed;
 }
 
-/* Import messages */
+/* Clear Board Button */
+#clear-board-btn {
+    background-color: #FCE4EF;
+    color: #B42345;
+    border: 1px solid #E8C5D4;
+}
 
+#clear-board-btn:hover {
+    background-color: #F5C5DA;
+}
+
+/* Import and Clear Messages */
 #import-message {
     text-align: center;
     margin: 10px 15px;
@@ -248,26 +283,7 @@ button:hover {
     color: #B42345;
 }
 
-
-/* Edit task button */
-
-.edit-btn {
-    background-color: #FCE4EF;
-    color: #731328;
-    border: none;
-    border-radius: 6px;
-    padding: 7px 12px;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.edit-btn:hover {
-    background-color: #F5C5DA;
-}
-
-
-/* Responsive controls */
-
+/* Small Screen Controls */
 @media (max-width: 500px) {
     .board-controls {
         flex-direction: column;
@@ -275,14 +291,14 @@ button:hover {
     }
 
     .board-controls input,
+    .board-controls select,
     .board-controls button {
         width: 100%;
         box-sizing: border-box;
     }
 }
 
-
-
+/* Responsive Board */
 @media (max-width: 700px) {
     .board {
         grid-template-columns: 1fr;
@@ -295,5 +311,10 @@ button:hover {
     form {
         flex-direction: column;
         align-items: stretch;
+    }
+
+    form input,
+    form select {
+        width: 100%;
     }
 }
